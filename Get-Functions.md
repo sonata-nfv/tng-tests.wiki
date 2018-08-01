@@ -44,16 +44,49 @@ This function will retrieve the SLAS from the selected environment
 ### Usage
 Example: getSlas "$env"
 
+## Get Functions
 
-
-## Upload Package
 ### Description
-This function will upload a package to the selected environment
+This function will retrieve the Functions from the selected environment
+
 ### Input
- * The environment file where it will upload the package.
- * The package file itself
+  The environment file 
+
 ### Output
-  * $Result will contain the packages array
+  * $Result will contain the Functions array
   * In the console you will see this operation logger info.
+
 ### Usage
-Example: uploadPackage "$env" "../commons/5gtango-ns-package-example.tgo"
+Example: getFunctions "$env"
+
+## Get Requests
+
+### Description
+This function will retrieve the Requests from the selected environment
+
+### Input
+  The environment file 
+
+### Output
+  * $Result will contain the Requests array
+  * In the console you will see this operation logger info.
+
+### Usage
+Example: getRequests "$env"
+
+## Get Slices
+
+### Description
+This function will retrieve the Slices from the selected environment
+
+### Input
+  The environment file 
+
+### Output
+  * $Result will contain the Slices array
+  * In the console you will see this operation logger info.
+
+### Usage
+Example: getSlices "$env"
+
+
