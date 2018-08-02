@@ -22,6 +22,26 @@ This function will retrieve the servicies from the selected environment
 
 ### Usage
 Example: getServices "$env"
+
+## Get Service
+### Description
+This function will retrieve a particular service filtered by the name, vendor and version.
+
+### Input
+  * The environment file
+  * The name, version and vendor
+
+### Output
+  * $Service will contain the full service json
+  * $Service_uuid will contain the service uuid
+  * $Service_status will contain the service status
+  * In the console you will see this operation logger info.
+
+### Usage
+Example: getService "$env" "NS-squid-haproxy" "0.1" "eu.5gtango"
+
+
+
 ## Get Policies
 ### Description
 This function will retrieve the Policies from the selected environment
