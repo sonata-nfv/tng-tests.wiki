@@ -42,6 +42,27 @@ Example: getService "$env" "NS-squid-haproxy" "0.1" "eu.5gtango"
 
 
 
+## Get Package
+### Description
+This function will retrieve a particular package filtered by the name, vendor and version.
+
+### Input
+  * The environment file
+  * The name, version and vendor
+
+### Output
+  * $Package will contain the full service json
+  * $Package_uuid will contain the service uuid
+  * $Package_status will contain the service status
+  * In the console you will see this operation logger info.
+
+### Usage
+Example: getPackage "$env" "ns-package-example" "0.1" "eu.5gtango"
+
+
+
+
+
 ## Get Policies
 ### Description
 This function will retrieve the Policies from the selected environment
