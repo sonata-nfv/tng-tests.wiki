@@ -14,3 +14,13 @@ For usage and additional info about the functions (needed params, return values,
 
 We have a script example here (https://github.com/sonata-nfv/tng-tests/blob/master/lib/test.sh)
 
+## Set Environment Function
+### Description
+This is a special function included in the library that will configure the env correctly for the operations in the rests of the tests:
+### Input
+ * The environment name
+### Output
+  * $env contain the environment need for the rest of the functions
+### Usage
+Example: setEnvironment "$environment Name"
+
