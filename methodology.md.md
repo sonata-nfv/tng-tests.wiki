@@ -1,11 +1,11 @@
 
 ## Network Services for testing 
-* **[NSID1V](https://github.com/sonata-nfv/tng-tests/tree/master/packages/NSID1V):** Simple NS, i.e. single VNF | Additional versions [OSM](https://github.com/sonata-nfv/tng-tests/tree/master/packages/NSID1V_OSM) | 
-* **[NSID2V](https://github.com/sonata-nfv/tng-tests/tree/master/packages/NSID1C):** Simple composite NS, i.e. two or more VNFs
-* **[NSID1C]():** Simple container based NS, i.e. single CNF
-* **NSID2C:** Simple container based NS, i.e. two CNFs
-* **NSID3V:** Scalable NS (VNF)
-* **NSID4:** Mixed NS (CNF and VNF)
+* **[NSID1V](https://github.com/sonata-nfv/tng-tests/tree/master/packages/NSID1V):** Simple NS, i.e. single VNF | Additional versions: [OSM](https://github.com/sonata-nfv/tng-tests/tree/master/packages/NSID1V_OSM) 
+* **[NSID2V](https://github.com/sonata-nfv/tng-tests/tree/master/packages/NSID2V):** Simple composite NS, i.e. two or more VNFs
+* **[NSID1C](https://github.com/sonata-nfv/tng-tests/tree/master/packages/NSID1C):** Simple container based NS, i.e. single CNF
+* **[NSID2C](https://github.com/sonata-nfv/tng-tests/tree/master/packages/NSID2C):** Simple container based NS, i.e. two CNFs
+* **NSID3V:** Scalable NS (VNF) -- not available 
+* **NSID4:** Mixed NS (CNF and VNF) -- not available 
 
 
 
