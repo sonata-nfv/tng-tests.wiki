@@ -10,5 +10,6 @@ This repository is about the 5GTANGO system level testing regime. The 5GTANGO pr
 
 
 ## [Methodology](methodology.md)
-## [Test Descriptors]
-## [Test Infrastructure deployment]
+## [DevOps Workflow](devops_wrkflow)
+## [Test Descriptors](test_descriptors)
+## [Test Infrastructure deployment](test_infrastructure_deployment)
