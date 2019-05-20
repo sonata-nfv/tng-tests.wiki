@@ -1,3 +1,9 @@
 # Welcome to the tng-tests wiki!
 
+## Introduction 
+This repository is about the 5GTANGO system level testing regime. The 5GTANGO project is developing and integrating three platforms (i) SONATA SP (a NFV MANO solution on steroids); (ii) 5GTANGO Validation and Verification Platform (VnV) and (iii) 5GTANGO Service Development Kit (SDN). In order to be able to validate the performant integration and compatibity with various deployment scenarios we describe and implement particular test cases under different infrasructure setups. This repository serves the purpose of presenting the tools and methodology for preparing the infrastructure, defining the test cases and executing them. 
 
+
+## [Methodology]
+## [Test Descriptors]
+## [Test Infrastructure deployment]
