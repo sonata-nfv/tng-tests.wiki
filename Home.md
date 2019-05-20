@@ -29,3 +29,11 @@ For the VnV the implemented test descriptors are available [here](https://github
 ### SDK 
 
 ## [Test Infrastructure deployment](test_infrastructure_deployment)
+
+* One Openstack based NFVI-PoP 
+* One K8s based NFVI-PoP 
+* Two or more Openstack based NFVI-PoP w/ or w/o WIM
+* Two or more K8s based NFVI-PoP w/ or w/o WIM
+* Mix of Openstack/K8s NFVI -PoP  w/ or w/o WIM 
+
+

@@ -7,13 +7,18 @@
 * **NSID3V:** Scalable NS (VNF) -- not available 
 * **NSID4:** Mixed NS (CNF and VNF) -- not available 
 
-## Policies and SLAs 
-
-Each deployment may be associated with particular SLAs or policies. The examples are located in the following link [Testing SLA](https://github.com/sonata-nfv/tng-tests/tree/master/slas). 
 
 ## xSM (FSM/SSM)
 
 The SONATA SP supports the concept of Service Specific Manager (SSM) and Function Specific Manager (FSM). Testing version of these managers are available in the following link [xSM](https://github.com/sonata-nfv/tng-tests/tree/master/xsm)
+
+## SLAs 
+
+Each deployment may be associated with particular SLAs or policies. The examples are located in the following link [Testing SLA](https://github.com/sonata-nfv/tng-tests/tree/master/slas). 
+
+## Policies 
+
+-- not available -- 
 
 ## Infrastructure Configurations for testing 
 
