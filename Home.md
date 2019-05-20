@@ -10,6 +10,22 @@ This repository is about the 5GTANGO system level testing regime. The 5GTANGO pr
 
 
 ## [Methodology](methodology.md)
+
 ## [DevOps Workflow](devops_wrkflow)
+
 ## [Test Descriptors](test_descriptors)
+
+### SONATA SP 
+
+The SONATA SP tests are available [here](https://github.com/sonata-nfv/tng-tests/tree/master/tests/SP). For now the two tests that are available, do not use Robot framework. 
+
+* [Environment health check](https://github.com/sonata-nfv/tng-tests/tree/master/tests/SP/env_health_check) 
+* [Stability test](https://github.com/sonata-nfv/tng-tests/tree/master/tests/SP/stability_instantiation)
+
+### VnV 
+
+For the VnV the implemented test descriptors are available [here](https://github.com/sonata-nfv/tng-tests/tree/master/tests/VnV), the media pilot is used for the implementation of the test. 
+
+### SDK 
+
 ## [Test Infrastructure deployment](test_infrastructure_deployment)
