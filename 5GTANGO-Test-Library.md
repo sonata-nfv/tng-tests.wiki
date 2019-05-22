@@ -1,9 +1,14 @@
-The tng-lib is available in Github here:
+The tng-lib is available in Github [here](https://github.com/sonata-nfv/tng-cli/tree/master/src/tnglib)
 
-https://github.com/sonata-nfv/tng-cli/tree/master/src/tnglib
-
-## How to use it
+## How to use it with robot framework
 WIP
+
+
+
+
+* Devops flow reference: [Devops Workflow](https://github.com/sonata-nfv/tng-tests/wiki/devops_wrkflow)
+* Working example reference: [example](https://github.com/sonata-nfv/tng-tests/tree/master/tests/VnV/test_immersive-media-pilot_e2e-streaming-performance)
+
 
 ## Global variables:
 ### Building all paths for global use
