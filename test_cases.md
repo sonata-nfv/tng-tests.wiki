@@ -22,19 +22,29 @@ This test performs the package on-boarding, instantiation and termination of a N
 
 1.5 NSID1C1V
 
+
 2. Policy test
+
 Add cases list
+
 
 3. Slicing test
+
 Add cases list
+
 
 4. SLA test
+
 Add cases list
+
 
 5. Manual Scaling
+
 Add cases list
 
+
 6. Automatic Scaling
+
 Add cases list
 
 ## VnV
