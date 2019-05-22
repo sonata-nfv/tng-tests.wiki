@@ -5,7 +5,7 @@
 ## Python
 
 ## Ruby
-To use the ruby logging library, you just need to innclude it in your `Gemfile`:
+In ruby we are using an [internal logging library](https://github.com/sonata-nfv/tng-gtk-utils), you just need to innclude it in your `Gemfile`:
 
 ```ruby
 ...
