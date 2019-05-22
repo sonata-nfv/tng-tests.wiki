@@ -5,7 +5,7 @@
 ## Python
 
 ## Ruby
-Ruby 5GTANGO Logging we are using an [internal logging library](https://github.com/sonata-nfv/tng-gtk-utils). The gem is available in [rubygems.org](tng-gtk-utils), you just need to include it in your `Gemfile`:
+In 5GTANGO Logging ruby version, we are using an [internal logging library](https://github.com/sonata-nfv/tng-gtk-utils). The gem is available in [rubygems.org](tng-gtk-utils), you just need to include it in your `Gemfile`:
 
 ```ruby
 ...
