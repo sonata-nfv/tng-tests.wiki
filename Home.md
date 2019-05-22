@@ -13,7 +13,7 @@ This repository is about the 5GTANGO system level testing regime. The 5GTANGO pr
 
 ## [DevOps Workflow](devops_wrkflow)
 
-## [Test Descriptors](test_descriptors)
+## [Test cases](test_cases)
 
 ### SONATA SP 
 
