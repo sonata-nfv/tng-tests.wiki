@@ -1,5 +1,3 @@
-# 5GTANGO TESTING LIBRARY
-
 The tng-lib is available in Github here:
 
 https://github.com/sonata-nfv/tng-cli/tree/master/src/tnglib
