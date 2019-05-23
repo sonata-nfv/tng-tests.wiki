@@ -1,6 +1,6 @@
-# Test Cases
+# # Test Cases
 
-## Meeting Notes 
+## F2F Meeting Notes (assignments) 
 * SP 
   * On-boarding - pre-create the package (Stavros) 
   * Instantiation (Thomas) - check if the SLA is available 
