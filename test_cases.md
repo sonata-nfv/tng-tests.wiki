@@ -14,7 +14,7 @@
   * OSM Pkg (Aureliano)
   * ONAP Pkg (Kevin),
   * Test Pkg Luis} 
-  * Test-execution (Planner - Curator - Executor) - Santi 
+  * Test-execution (Planner - Curator - Executor) - Santi - DONE
   * Profiler (Tasos) 
 
 ## SP
