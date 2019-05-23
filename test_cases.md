@@ -1,5 +1,23 @@
 # Test Cases
 
+## Meeting Notes 
+
+* SP 
+		* On-boarding - pre-create the package (Stavros) 
+		* Instantiation (Thomas) - check if the SLA is available 
+			* SLA and policing (Evgenia, Eleni) - check if the SLA and policing is enforced
+		* Slice {Creation, Termination} stitching two NSs (Pol)
+		* Scaling Out / In (Thomas) - manual 
+		* Scaling Out / In (Eleni) - based on policy (automated) 
+		* Termination (Stavros)
+	* VnV
+		* On-boarding  {Tango Pkg (Aureliano) 
+		* , OSM Pkg (Aureliano)
+		* , ONAP Pkg (Kevin),
+		*  Test Pkg Luis} 
+		* Test-execution (Planner - Curator - Executor) - Santi 
+		* Profiler (Tasos) 
+
 ## SP
 1. Simple Service Lifecycle.
 This test performs the package on-boarding, instantiation and termination of a Network Service
@@ -56,7 +74,6 @@ To be defined maybe tests with specific probes
 
 ## Resources:
 Add package List -
-
 
 
 
