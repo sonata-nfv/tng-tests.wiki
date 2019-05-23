@@ -2,8 +2,12 @@ The tng-lib is available in Github [here](https://github.com/sonata-nfv/tng-cli/
 
 ## How to use it with robot framework
 WIP
+* In order to use with Robot, you would have to install the library, and add to your Robot test:
 
-
+```robot
+*** Settings ***
+Library           tnglib
+```
 
 
 * Devops flow reference: [Devops Workflow](https://github.com/sonata-nfv/tng-tests/wiki/devops_wrkflow)
