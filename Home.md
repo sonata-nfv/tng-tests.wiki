@@ -36,4 +36,5 @@ For the VnV the implemented test descriptors are available [here](https://github
 * Two or more K8s based NFVI-PoP w/ or w/o WIM
 * Mix of Openstack/K8s NFVI -PoP  w/ or w/o WIM 
 
+Further information at 5GTANGO internal [wiki](https://git.cs.upb.de/5gtango/generalInfo/wikis/wp6/Task%206.1)
 
