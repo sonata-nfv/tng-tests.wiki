@@ -2,7 +2,7 @@
 
 ## Meeting Notes 
 
-* SP 
+        * SP 
 		* On-boarding - pre-create the package (Stavros) 
 		* Instantiation (Thomas) - check if the SLA is available 
 			* SLA and policing (Evgenia, Eleni) - check if the SLA and policing is enforced
