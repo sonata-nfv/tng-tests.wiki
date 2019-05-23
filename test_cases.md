@@ -15,7 +15,7 @@
   * ONAP Pkg (Kevin),
   * Test Pkg Luis} 
   * Test-execution (Planner - Curator - Executor) - Santi 
-		* Profiler (Tasos) 
+  * Profiler (Tasos) 
 
 ## SP
 1. Simple Service Lifecycle.
