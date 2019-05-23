@@ -19,12 +19,12 @@
   * Profiler (Tasos) 
 
 ## SP
-1. Simple Service Lifecycle.
+1. Simple Service Lifecycle. Stavros/GX
 This test performs the package on-boarding, instantiation and termination of a Network Service
 
-1.1 NSID1C - DONE
+1.1 NSID1C - DONE 
 
-1.2 NSID1V
+1.2 NSID1V 
 
 1.3 NSID2C
 
@@ -38,30 +38,32 @@ This test performs the package on-boarding, instantiation and termination of a N
 
 1.4.2 Multi VIM
 
+1.4.3 WIM
+
 1.5 NSID1C1V
 
 
-2. Policy test
+2. Policy test (Eleni/Tasos)
 
 Add cases list
 
 
-3. Slicing test
+3. Slicing test (Pol)
 
 Add cases list
 
 
-4. SLA test
+4. SLA test (Marios/Evgenia)
 
 Add cases list
 
 
-5. Manual Scaling
+5. Manual Scaling (Felipe)
 
 Add cases list
 
 
-6. Automatic Scaling
+6. Automatic Scaling (Eleni/Thomas)
 
 Add cases list
 
