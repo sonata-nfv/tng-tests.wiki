@@ -21,7 +21,7 @@
 1. Simple Service Lifecycle.
 This test performs the package on-boarding, instantiation and termination of a Network Service
 
-1.1 NSID1C
+1.1 NSID1C - DONE
 
 1.2 NSID1V
 
