@@ -8,7 +8,14 @@ WIP
 *** Settings ***
 Library           tnglib
 ```
-
+When you want to use a method, you can write as any other known keyword in Robot Framework. Example:
+```robot
+*** Test Cases ***
+Setting the SP Path
+    Set SP Path     ${HOST}   # This is a method from tnglib
+    ${result} =     Sp Health Check
+    Should Be True   ${result}
+```
 
 * Devops flow reference: [Devops Workflow](https://github.com/sonata-nfv/tng-tests/wiki/devops_wrkflow)
 * Working example reference: [example](https://github.com/sonata-nfv/tng-tests/tree/master/tests/VnV/test_immersive-media-pilot_e2e-streaming-performance)
