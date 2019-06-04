@@ -19,7 +19,7 @@
   * Profiler (Tasos) 
 
 ## SP
-1. Simple Service Lifecycle. Stavros/GX
+**1. Simple Service Lifecycle. Stavros/GX**
 This test performs the package on-boarding, instantiation and termination of a Network Service
 
 1.1 NSID1C
@@ -52,27 +52,43 @@ Network service that deploys 1 container in one VIM and one VM in other VIM
 1.6 WIM
 This Reuse the case 1.3.2, 1.4.2 and 1.5 and create a test 
 
-2. Policy test (Eleni/Tasos)
+**2. Policy test (Eleni/Tasos)**
 Add cases list
 
-3. Slicing test (Pol)
+**3. Slicing test (Pol)**
+
+3.1 Network Service Composition
+A Network Slice contains 3 Network Services interconnected among them by 2 Virtual Links (networks). The test uses a Network Slice Templated descriptor (NSTd) which defines the Network Slice to instantiate and terminate.
+
+3.1.1 Slice that is comprised of 3 NS with 1 VNFs each, linked among them
+
+3.1.2 Slice that is comprised of 3 NS, 2 with 1 VNFs and 1 with 1 CNF, linked among them
+
+3.2 Share Network Service Two equal Network Slice, that each slice contains 3 Network Services interconnected. The middle NSS is share between 2 Slice.
+
+3.2.1 The shared NSS is a VNF where the slices are (NS1(VNF) - NS2(VNF) - NS3(VNF)) and (NS1(CNF) - NS2(CNF) - NS3(CNF))
+
+3.2.2 The shared NSS is a CNF where the slices are (NS1(VNF) - NS2(CNF) - NS3(VNF)) and (NS1(CNF) - NS2(VNF) - NS3(CNF))
+
+3.3 SLA within Network Slice
+
+3.3.1 The Slice1 has the SLA1 applied, and the Slice2 has the SLA2 applied.
+
+**4. SLA test (Marios/Evgenia)**
 Add cases list
 
-4. SLA test (Marios/Evgenia)
+**5. Manual Scaling (Felipe)**
 Add cases list
 
-5. Manual Scaling (Felipe)
-Add cases list
-
-6. Automatic Scaling (Eleni/Thomas)
+**6. Automatic Scaling (Eleni/Thomas)**
 Add cases list
 
 
 ## VnV
-1. Basic Flow
+**1. Basic Flow**
 Add cases list
 
-2. VnV Features
+**2. VnV Features**
 To be defined maybe tests with specific probes
 
 ## Resources:
