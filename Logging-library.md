@@ -98,6 +98,7 @@ Tng::Gtk::Utils::Logger.debug(component:'component name', operation:'method name
 | pluginmanager               | yes    |                                         |
 | tng-cat                     |        |                                         |
 | tng-portal                  |        |                                         |
+| tng-policy-mngr             |        |                                         |
 
 ### VnV Components
 | Component                | Ready? | Comment                                 |
