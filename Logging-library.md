@@ -62,3 +62,62 @@ And use it, like in
 Tng::Gtk::Utils::Logger.debug(component:'component name', operation:'method name', message:'whatever message')
 ...
 ```
+
+### SP components
+| Component                   | Ready? | Comment                                 |
+|-----------------------------|--------|-----------------------------------------|
+| tng-sla-mgmt                | yes    |                                         |
+| tng-slice-mngr              |        |                                         |
+| tng-sec-gtw                 | no     | Felipe: it is an nginx, I have to check |
+| tng-gtk-usr                 |        |                                         |
+| tng-gtk-sp                  | yes    |                                         |
+| tng-gtk-common              | yes    |                                         |
+| tng-api-gtw                 | yes    |                                         |
+| tng-sdk-package             | yes    |                                         |
+| tng-rep                     | yes    |                                         |
+| tng-sp-ia-wtapi             |        |                                         |
+| wim-wrapper-mock            | yes    |                                         |
+| wim-wrapper-vtn             | yes    |                                         |
+| tng-sp-ia-k8s               | yes    |                                         |
+| vim-wrapper-ovs             | yes    |                                         |
+| vim-wrapper-mock            | yes    |                                         |
+| vim-wrapper-heat            | yes    |                                         |
+| ia-nbi                      | yes    |                                         |
+| son-monitor-spprobe         |        |                                         |
+| son-monitor-grafana         |        |                                         |
+| son-monitor-snmpmng         |        |                                         |
+| son-monitor-manager         |        |                                         |
+| son-monitor-alertmanager    |        |                                         |
+| son-monitor-prometheus      |        |                                         |
+| son-monitor-pushgateway     |        |                                         |
+| placementplugin             | yes    |                                         |
+| placementexecutive          | yes    |                                         |
+| specificmanagerregistry     | yes    |                                         |
+| functionlifecyclemanagement | yes    |                                         |
+| servicelifecyclemanagement  | yes    |                                         |
+| pluginmanager               | yes    |                                         |
+| tng-cat                     |        |                                         |
+| tng-portal                  |        |                                         |
+
+### VnV Components
+| Component                | Ready? | Comment                                 |
+|--------------------------|--------|-----------------------------------------|
+| tng-sdk-package          | yes    |                                         |
+| tng-api-gtw              | yes    |                                         |
+| tng-sec-gtw              | no     | Felipe: it is an nginx, I have to check |
+| tng-gtk-usr              | yes    |                                         |
+| tng-gtk-vnv              | yes    |                                         |
+| tng-gtk-common           | yes    |                                         |
+| tng-rep                  | yes    |                                         |
+| tng-vnv-platform-adapter |        |                                         |
+| tng-sdk-analyze-weight   |        |                                         |
+| tng-vnv-executor         |        |                                         |
+| tng-vnv-planner          |        |                                         |
+| tng-vnv-curator          |        |                                         |
+| tng-vnv-dsm              | yes    |                                         |
+| tng-portal               | yes    |                                         |
+| tng-cat                  |        |                                         |
+| son-vnv-monitor-manager  |        |                                         |
+| son-monitor-grafana      |        |                                         |
+| son-monitor-prometheus   |        |                                         |
+| son-monitor-pushgateway  |        |                                         |
