@@ -62,7 +62,7 @@ And use it, like in
 Tng::Gtk::Utils::Logger.debug(component:'component name', operation:'method name', message:'whatever message')
 ...
 ```
-
+## Checklist
 ### SP components
 | Component                   | Ready? | Comment                                 |
 |-----------------------------|--------|-----------------------------------------|
