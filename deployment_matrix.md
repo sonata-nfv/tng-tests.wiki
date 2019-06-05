@@ -2,11 +2,11 @@
 
 | Environment                 | Openstack     | Kubernetes  | WIM (ODL)  | Comment                                     |
 |-----------------------------|---------------|-------------|------------|---------------------------------------------|
-| pre-int-sp-ath.5gtango.eu   | 10.100.32.200 | 10.200.16.2 | 10.30.0.13 |                                             |
-| int-sp-ath.5gtango.eu       | 10.100.32.200 | 10.200.16.2 |            |                                             |
-| sta-sp-ath.5gtango.eu       | 10.100.32.200 |             |            |                                             |
-| sta-sp-ath-v4-0.5gtango.eu  | 10.100.32.200 |             |            |                                             |
-| sta-sp-ath.5gtango.eu       | 10.100.32.200 |             |            |                                             |
+| pre-int-sp-ath.5gtango.eu   | mock | 10.200.16.2 | 10.30.0.13 |                                             |
+| int-sp-ath.5gtango.eu       | 10.100.19.2 | 10.200.16.2 |            |                                             |
+| sta-sp-ath.5gtango.eu       | 10.100.19.2 |             |            |                                             |
+| sta-sp-ath-v4-0.5gtango.eu  | 10.100.19.2 |             |            |                                             |
+| sta-sp-ath.5gtango.eu       | 10.100.19.2 |             |            |                                             |
 | qual-sp-bcn.5gtango.eu      | 10.120.0.18   | 10.200.16.2 |            |                                             |
 | sta-vnv-ath-v4-0.5gtango.eu |               |             |            | SP: sta-sp-ath-v4-0.5gtango.eu              |
 | pre-int-vnv-bcn.5gtango.eu  |               |             |            | SP: qual-sp-bcn.5gtango.eu                  |
