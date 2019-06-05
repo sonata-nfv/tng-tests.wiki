@@ -68,7 +68,7 @@ Tng::Gtk::Utils::Logger.debug(component:'component name', operation:'method name
 |-----------------------------|--------|-----------------------------------------|
 | tng-sla-mgmt                | yes    |                                         |
 | tng-slice-mngr              |        |                                         |
-| tng-sec-gtw                 | no     | Felipe: it is an nginx, I have to check |
+| tng-sec-gtw                 | no     | Felipe: it is an nginx, I have to check; José: not only, you've got the router, written in ruby and with logs |
 | tng-gtk-usr                 |        |                                         |
 | tng-gtk-sp                  | yes    |                                         |
 | tng-gtk-common              | yes    |                                         |
