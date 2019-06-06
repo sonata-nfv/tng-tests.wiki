@@ -74,8 +74,16 @@ A Network Slice contains 3 Network Services interconnected among them by 2 Virtu
 
 3.3.1 The Slice1 has the SLA1 applied, and the Slice2 has the SLA2 applied.
 
-**4. SLA test (Marios/Evgenia)**
-Add cases list
+**4. SLA test (Marios/Evgenia)**    
+
+4.1 SLA that refers to a Service with public License     
+Public License = (public - exp Date: Date.today + 1 day - #instances 2)
+
+4.2 SLA that refers to a Service with trial License       
+Trial License = (trial - exp Date: Date.today + 1 day - #instances 2)
+
+4.3 SLA that refers to a Service with private License     
+Private License = (private - exp Date: Date.today + 1 day - #instances 2)
 
 **5. Manual Scaling (Felipe)**
 Add cases list
