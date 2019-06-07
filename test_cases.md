@@ -88,7 +88,7 @@ Private License = (private - exp Date: Date.today + 1 day - #instances 2)
 **5. Manual Scaling (Felipe)**
  5.1 VNFSCALE
  Manual Scaling of a Service composed by VNFs
- 5.2 CNSCALE
+ 5.2 CNFSCALE
  Manual Scaling of a Service composed by CNFs
 
 **6. Automatic Scaling (Eleni/Thomas)**
