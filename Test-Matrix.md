@@ -3,3 +3,4 @@
 | Test                 | Status                                                                                                                                        |
 |----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|
 | test-base-deployment | [![Build Status](https://jenkins.sonata-nfv.eu/buildStatus/icon?job=test-base-deployment)](https://jenkins.sonata-nfv.eu/job/test-base-deployment/) |
+| test-SimpleServiceLifecycle-NSID1C | [![Build Status](https://jenkins.sonata-nfv.eu/buildStatus/icon?test-SimpleServiceLifecycle-NSID1C)](https://jenkins.sonata-nfv.eu/job/test-SimpleServiceLifecycle-NSID1C/) |
