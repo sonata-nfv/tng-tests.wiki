@@ -97,7 +97,7 @@ Tng::Gtk::Utils::Logger.debug(component:'component name', operation:'method name
 | servicelifecyclemanagement  | yes    |                                         |
 | pluginmanager               | yes    |                                         |
 | tng-cat                     |        |                                         |
-| tng-portal                  |        |                                         |
+| tng-portal                  | NA     |                                         |
 | tng-policy-mngr             |        |                                         |
 
 ### VnV Components
@@ -116,7 +116,7 @@ Tng::Gtk::Utils::Logger.debug(component:'component name', operation:'method name
 | tng-vnv-planner          |        |                                         |
 | tng-vnv-curator          |        |                                         |
 | tng-vnv-dsm              | yes    |                                         |
-| tng-portal               | yes    |                                         |
+| tng-portal               | NA     |                                         |
 | tng-cat                  |        |                                         |
 | son-vnv-monitor-manager  |        |                                         |
 | son-monitor-grafana      |        |                                         |
