@@ -69,7 +69,7 @@ Tng::Gtk::Utils::Logger.debug(component:'component name', operation:'method name
 | tng-sla-mgmt                | yes    |                                         |
 | tng-slice-mngr              |        |                                         |
 | tng-sec-gtw                 | no     | Felipe: it is an nginx, I have to check; José: not only, you've got the router, written in ruby and with logs |
-| tng-gtk-usr                 |        |                                         |
+| tng-gtk-usr                 | yes    |                                         |
 | tng-gtk-sp                  | yes    |                                         |
 | tng-gtk-common              | yes    |                                         |
 | tng-api-gtw                 | yes    |                                         |
@@ -110,7 +110,7 @@ Tng::Gtk::Utils::Logger.debug(component:'component name', operation:'method name
 | tng-gtk-vnv              | yes    |                                         |
 | tng-gtk-common           | yes    |                                         |
 | tng-rep                  | yes    |                                         |
-| tng-vnv-platform-adapter |        |                                         |
+| tng-vnv-platform-adapter | yes    |                                         |
 | tng-sdk-analyze-weight   |        |                                         |
 | tng-vnv-executor         |        |                                         |
 | tng-vnv-planner          |        |                                         |
