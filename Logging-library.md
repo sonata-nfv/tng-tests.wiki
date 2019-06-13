@@ -83,13 +83,13 @@ Tng::Gtk::Utils::Logger.debug(component:'component name', operation:'method name
 | vim-wrapper-mock            | yes    |                                         |
 | vim-wrapper-heat            | yes    |                                         |
 | ia-nbi                      | yes    |                                         |
-| son-monitor-spprobe         |        |                                         |
-| son-monitor-grafana         |        |                                         |
-| son-monitor-snmpmng         |        |                                         |
-| son-monitor-manager         |        |                                         |
-| son-monitor-alertmanager    |        |                                         |
-| son-monitor-prometheus      |        |                                         |
-| son-monitor-pushgateway     |        |                                         |
+| son-monitor-spprobe         | no     | Panos K: These implemetations are running outside the SP and supports file logging                                         |
+| son-monitor-grafana         | NA     |                                         |
+| son-monitor-snmpmng         | yes    |                                         |
+| son-monitor-manager         | yes    |                                         |
+| son-monitor-alertmanager    | yes    |                                         |
+| son-monitor-prometheus      | yes    |                                         |
+| son-monitor-pushgateway     | NA    |                                         |
 | placementplugin             | yes    |                                         |
 | placementexecutive          | yes    |                                         |
 | specificmanagerregistry     | yes    |                                         |
@@ -118,7 +118,7 @@ Tng::Gtk::Utils::Logger.debug(component:'component name', operation:'method name
 | tng-vnv-dsm              | yes    |                                         |
 | tng-portal               | NA     |                                         |
 | tng-cat                  |        |                                         |
-| son-vnv-monitor-manager  |        |                                         |
-| son-monitor-grafana      |        |                                         |
-| son-monitor-prometheus   |        |                                         |
-| son-monitor-pushgateway  |        |                                         |
+| son-vnv-monitor-manager  |yes     |                                         |
+| son-monitor-grafana      |NA      |                                         |
+| son-monitor-prometheus   |yes     |                                         |
+| son-monitor-pushgateway  |NA      |                                         |
