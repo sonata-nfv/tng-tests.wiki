@@ -83,7 +83,7 @@ Tng::Gtk::Utils::Logger.debug(component:'component name', operation:'method name
 | vim-wrapper-mock            | yes    |                                         |
 | vim-wrapper-heat            | yes    |                                         |
 | ia-nbi                      | yes    |                                         |
-| son-monitor-spprobe         | no     | Panos K: These implemetations are running outside the SP and supports file logging                                         |
+| son-monitor-spprobe         | no     | Panos K: These implemetations are running outside the SP and support file logging                                         |
 | son-monitor-grafana         | NA     |                                         |
 | son-monitor-snmpmng         | yes    |                                         |
 | son-monitor-manager         | yes    |                                         |
