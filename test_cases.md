@@ -66,9 +66,9 @@ A Network Slice contains 3 Network Services interconnected among them by 2 Virtu
 
 3.2 Share Network Service Two equal Network Slice, that each slice contains 3 Network Services interconnected. The middle NSS is share between 2 Slice.
 
-3.2.1 The shared NSS is a VNF where the slices are (NS1(VNF) - NS2(VNF) - NS3(VNF)) and (NS1(CNF) - NS2(CNF) - NS3(CNF))
+3.2.1 The shared NSS is a VNF where the slices are (NS1(VNF) - NS2(VNF) - NS3(VNF)) and (NS1(VNF) - NS2(VNF) - NS3(VNF))
 
-3.2.2 The shared NSS is a CNF where the slices are (NS1(VNF) - NS2(CNF) - NS3(VNF)) and (NS1(CNF) - NS2(VNF) - NS3(CNF))
+3.2.2 The shared NSS is a CNF where the slices are (NS1(VNF) - NS2(CNF) - NS3(VNF)) and (NS1(CNF) - NS2(CNF) - NS3(CNF))
 
 3.3 SLA within Network Slice
 
