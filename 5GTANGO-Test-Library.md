@@ -339,6 +339,18 @@ attach_policy(policy_uuid, service_uuid, sla_uuid):
     """
 ```
 
+### Logs
+```python
+get_logs():
+    """Returns all the error logs from an specific environment from Graylogs.
+    :param from: Timerange start example: "2019-04-25 17:11:01.201".
+    :param to: Timerange end example: "2019-04-25 17:26:01.201".
+    :param sp_path: Url of the SP. 
+    :param file: Boolean to write the logs to file (Default=True).
+    :output: File (if param file is True) with the error logs from Graylogs for the sp_path.
+    """
+```
+
 # VnV Available methods:
 
 ### tests
