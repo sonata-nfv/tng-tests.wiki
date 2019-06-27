@@ -75,7 +75,7 @@ Tng::Gtk::Utils::Logger.debug(component:'component name', operation:'method name
 | tng-api-gtw                 | yes    |                                         |
 | tng-sdk-package             | yes    |                                         |
 | tng-rep                     | yes    |                                         |
-| tng-sp-ia-wtapi             |        |                                         |
+| tng-sp-ia-wtapi             | yes    |                                         |
 | wim-wrapper-mock            | yes    |                                         |
 | wim-wrapper-vtn             | yes    |                                         |
 | tng-sp-ia-k8s               | yes    |                                         |
@@ -114,7 +114,7 @@ Tng::Gtk::Utils::Logger.debug(component:'component name', operation:'method name
 | tng-sdk-analyze-weight   |        |                                         |
 | tng-vnv-executor         |        |                                         |
 | tng-vnv-planner          |        |                                         |
-| tng-vnv-curator          |        |                                         |
+| tng-vnv-curator          | yes    |                                         |
 | tng-vnv-dsm              | yes    |                                         |
 | tng-portal               | NA     |                                         |
 | tng-cat                  |        |                                         |
