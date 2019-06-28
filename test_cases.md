@@ -53,7 +53,19 @@ Network service that deploys 1 container in one VIM and one VM in other VIM
 This Reuse the case 1.3.2, 1.4.2 and 1.5 and create a test 
 
 **2. Policy test (Eleni/Tasos)**
-Add cases list
+
+2.1 Policies CRUD Functions  
+Deploy a package (haproxy-squid). Create a policy for the NS. Edit the policy. Clone the policy. Remove the package and the associated policy. Add/remove a placement policy  
+
+2.2 Runtime Policy basic lifecycle  
+Deploy the haproxy-squid NS package. Create a default policy for the NS. Instantiate the NS. Check that monitoring rules are enabled successfully. Scale in and out the squid vnf. Undeploy the service and delete policy  
+
+2.3 Runtime Policy binded with SLA  
+Deploy the haproxy-squid NS package. Create a sample SLA. Create a policy for the NS. Bind the policy with the SLA. Instantiate the NS. Check that monitoring rules are enabled successfully. Scale in and out the squid vnf. Undeploy the service and delete policy  
+ 
+2.4 Runtime Policy activation/deactivation  
+Deploy the haproxy-squid NS package. Instantiate the NS. Create a policy for that NS. Activate the policy. Check that monitoring rules are enabled successfully. Scale in and out the squid vnf. Deactivate the policy. Undeploy the service and delete policy.  
+
 
 **3. Slicing test (Pol)**
 
