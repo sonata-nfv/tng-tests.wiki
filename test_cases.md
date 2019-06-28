@@ -16,7 +16,7 @@
   * ONAP Pkg (Kevin),
   * Test Pkg Luis} 
   * Test-execution (Planner - Curator - Executor) - Santi - DONE
-  * Profiler (Tasos) 
+  * Test-analytic-engine (Eleni) 
 
 ## SP
 **1. Simple Service Lifecycle. Stavros/GX**
