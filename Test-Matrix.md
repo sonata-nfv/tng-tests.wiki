@@ -12,4 +12,5 @@
 | test-test_sla_e2e-4.3 | [![Build Status](https://jenkins.sonata-nfv.eu/buildStatus/icon?job=test-test_sla_e2e-4.3)](https://jenkins.sonata-nfv.eu/view/TESTS/job/test-test_sla_e2e-4.3/) |
 | test-slice-3.1.1 | [![Build Status](https://jenkins.sonata-nfv.eu/buildStatus/icon?job=test-slice-3.1.1)](https://jenkins.sonata-nfv.eu/view/TESTS/job/test-slice-3.1.1/) |
 | test-slice-3.2.1 | [![Build Status](https://jenkins.sonata-nfv.eu/buildStatus/icon?job=test-slice-3.2.1)](https://jenkins.sonata-nfv.eu/view/TESTS/job/test-slice-3.2.1/) |
+| test-slice-3.3.1 | [![Build Status](https://jenkins.sonata-nfv.eu/buildStatus/icon?job=test-slice-3.3.1)](https://jenkins.sonata-nfv.eu/view/TESTS/job/test-slice-3.3.1/) |
 | test-robot-IMP | [![Build Status](https://jenkins.sonata-nfv.eu/buildStatus/icon?job=test-robot-IMP)](https://jenkins.sonata-nfv.eu/view/TESTS/job/test-robot-IMP/) |
